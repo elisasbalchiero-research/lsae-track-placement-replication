@@ -1,0 +1,18 @@
+# Restricted or locally generated research data
+*.dta
+*.sav
+*.csv
+*.xlsx
+*.xls
+
+# Stata logs, graphs, and generated results
+*.log
+*.gph
+*.ster
+*.smcl
+/output/
+/working/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
